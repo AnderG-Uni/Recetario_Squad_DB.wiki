@@ -1,5 +1,5 @@
 
-# Documento de Arquitectura
+# Documento_de_Arquitectura
 [Wrold](https://docs.google.com/document/d/1bCSaq4cyJxkVvCBs1ojz0Iw9vSDMR2Wo/edit?usp=sharing&ouid=109237995451125301485&rtpof=true&sd=true)
 
 # Documento de identificación de riesgos
