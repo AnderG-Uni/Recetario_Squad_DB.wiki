@@ -1,12 +1,12 @@
 
-#Documento de Arquitectura
+# Documento de Arquitectura
 [Wrold](https://docs.google.com/document/d/1bCSaq4cyJxkVvCBs1ojz0Iw9vSDMR2Wo/edit?usp=sharing&ouid=109237995451125301485&rtpof=true&sd=true)
 
-#Documento de identificación de riesgos
+# Documento de identificación de riesgos
 [Excel](https://docs.google.com/spreadsheets/d/1Bc5RlD5WhF972c4zHC9mzhBTjBdTS5fk/edit?usp=sharing&ouid=109237995451125301485&rtpof=true&sd=true)
 
-#Documento de Vistas
+# Documento de Vistas
 [Drawio](https://drive.google.com/file/d/1jQxhqpx4TdZcJPMhbXVabvq6CBF68hQ3/view?usp=sharing)
 
-#Documentos
-[Drive](https://drive.google.com/drive/u/0/folders/1OgcrJu3M74J-RM5LhOz3hlih29s_Sx92)
+# Documentos
+[Drive](https://drive.google.com/drive/folders/1OgcrJu3M74J-RM5LhOz3hlih29s_Sx92?usp=sharing)
