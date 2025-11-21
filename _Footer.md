@@ -13,3 +13,6 @@
 
 # Codigo SQL POSTGRES
 [Drive](https://drive.google.com/file/d/1z5updWg516yVJ4V_McBncVErtBFJ9Mi5/view?usp=sharing)
+
+# VIDEO
+[Video](https://1drv.ms/f/c/320562682f1e67fb/EpKm_G9y56NKrJyBpI2f8e4BA6A8J0YCFqUl83fjTbCaNA?e=bM4LOB)
