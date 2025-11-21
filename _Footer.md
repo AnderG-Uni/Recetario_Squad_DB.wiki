@@ -15,7 +15,11 @@
 [Drive](https://drive.google.com/file/d/1z5updWg516yVJ4V_McBncVErtBFJ9Mi5/view?usp=sharing)
 
 # Documentación Backend
-[Drive](https://drive.google.com/drive/folders/1t7qTnIcgtD_rM3q7W3-lUE6Yf_MgG75v?usp=sharing)
+[Drive](https://drive.google.com/file/d/1jBnTUiG8RD4ZDuaocP6nM2Y0ybLocN3J/view?usp=sharing)
+
+"Pruebas de Endpoints
+[Documento](https://docs.google.com/document/d/18rfaTi_Q1XGnCv9W0n3eeNNYwW1nTb4wfjDV18rV5ic/edit?usp=sharing
+)
 
 # VIDEO
 [Video](https://1drv.ms/f/c/320562682f1e67fb/EpKm_G9y56NKrJyBpI2f8e4BA6A8J0YCFqUl83fjTbCaNA?e=bM4LOB)
