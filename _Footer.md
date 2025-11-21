@@ -10,3 +10,6 @@
 
 # Documentos
 [Drive](https://drive.google.com/drive/folders/1OgcrJu3M74J-RM5LhOz3hlih29s_Sx92?usp=sharing)
+
+# Codigo SQL POSTGRES
+[Drive](https://drive.google.com/file/d/1z5updWg516yVJ4V_McBncVErtBFJ9Mi5/view?usp=sharing)
